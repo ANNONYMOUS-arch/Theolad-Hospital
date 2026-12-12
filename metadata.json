@@ -1,0 +1,6 @@
+{
+  "name": "Theolad Hospital",
+  "description": "Private hospital in Bariga, Lagos providing accessible, patient-centred healthcare and hospital enquiry services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
